@@ -1,45 +1,23 @@
-# --- Dependencies ---
-node_modules/
-  
-# --- Build & Dist ---
-dist/
-web-build/
-uploads/
-
-# --- Expo / React Native ---
-.expo/
-android/.gradle
-android/keystores/release.keystore
-*.apk
-
-# --- Certificates & Keys ---
-*.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-*.pem
-
-# --- Metro Bundler ---
-.metro-health-check*
-
-# --- Debug Logs ---
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-access.log
-
-# --- macOS ---
+# macOS
 .DS_Store
 
-# --- Local Env Files ---
+# Xcode
+DerivedData/
+build/
+*.xcuserdatad/
+xcuserdata/
+*.xcuserstate
+
+# SwiftPM
+.swiftpm/
+.build/
+Package.resolved
+
+# Secrets / Local config
+GoogleService-Info.plist
+SupabaseConfig.plist
 .env
-.env*.local
+.env.*
 
-# --- TypeScript ---
-*.tsbuildinfo
-
-# --- Editor ---
-.vscode
-
+# Logs
+*.log
